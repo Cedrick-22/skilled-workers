@@ -1,1 +1,157 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skilled Workers | Build a Better Future</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: white;
+      line-height: 1.6;
+    }
+    header {
+      background: #0b1b30;
+      padding: 20px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .logo { font-size: 25px; font-weight: bold; color: #16a5ff; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; }
+    nav a:hover { color: #16a5ff; }
+    .hero {
+      padding: 85px 7%;
+      text-align: center;
+      background: linear-gradient(120deg, #071426, #124b7c);
+    }
+    .hero h1 { font-size: clamp(35px, 6vw, 60px); line-height: 1.2; }
+    .hero h1 span { color: #16a5ff; }
+    .hero p { max-width: 650px; margin: 20px auto; color: #d2deeb; }
+    .search {
+      display: flex;
+      max-width: 650px;
+      margin: 30px auto;
+      gap: 10px;
+    }
+    input {
+      flex: 1;
+      min-width: 0;
+      padding: 15px;
+      border: none;
+      border-radius: 8px;
+    }
+    button {
+      padding: 14px 22px;
+      border: none;
+      border-radius: 8px;
+      background: #078df0;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #006fc5; }
+    section { padding: 55px 7%; }
+    h2 { text-align: center; margin-bottom: 30px; font-size: 30px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #122941;
+      padding: 28px;
+      border: 1px solid #244969;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .card h3 { color: #16a5ff; margin-bottom: 10px; }
+    .about { text-align: center; background: #0b1b30; }
+    .about p { max-width: 700px; margin: auto; color: #c9d6e4; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #030b16;
+      color: #aab9c9;
+    }
+    @media(max-width: 600px) {
+      header { justify-content: center; }
+      .search { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">⚙ Skilled Workers</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#jobs">Find Jobs</a>
+    <a href="#workers">Find Workers</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <h1>Skilled Workers<br><span>Build a Better Future</span></h1>
+    <p>Connecting talented professionals with employers.
+       Discover opportunities, showcase your skills and grow your career.</p>
+    <div class="search">
+      <input id="searchInput" placeholder="Search jobs or skills...">
+      <button onclick="searchJobs()">Search</button>
+    </div>
+  </section>
+
+  <section id="jobs">
+    <h2>Find Job Opportunities</h2>
+    <div class="cards">
+      <div class="card"><h3>Technology</h3><p>IT specialists and developers.</p></div>
+      <div class="card"><h3>Construction</h3><p>Builders and technicians.</p></div>
+      <div class="card"><h3>Healthcare</h3><p>Healthcare professionals.</p></div>
+      <div class="card"><h3>Education</h3><p>Teachers and trainers.</p></div>
+    </div>
+  </section>
+
+  <section id="workers">
+    <h2>Find Skilled Workers</h2>
+    <div class="cards">
+      <div class="card"><h3>Qualified Professionals</h3><p>Discover people with valuable skills.</p></div>
+      <div class="card"><h3>Reliable Services</h3><p>Connect with experienced workers.</p></div>
+      <div class="card"><h3>Grow Together</h3><p>Build professional relationships.</p></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Skilled Workers</h2>
+    <p>Our mission is to connect skilled workers with employers
+       and make finding job opportunities easier for everyone.</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <p>Contact: info@skilledworkers.com</p>
+  <p>© 2026 Skilled Workers. All rights reserved.</p>
+</footer>
+
+<script>
+  function searchJobs() {
+    const term = document.getElementById("searchInput").value.trim();
+    if (!term) {
+      alert("Please enter a job or skill to search.");
+      return;
+    }
+    alert("You searched for: " + term + ". Job search will be connected soon!");
+  }
+</script>
+
+</body>
+</html>
+
